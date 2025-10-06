@@ -79,7 +79,7 @@ export default function Home() {
               </div>
               <div>
                 <h1 className="text-xl font-semibold text-gray-800">AI Assistant</h1>
-                <p className="text-gray-500 text-sm">Understanding new things</p>
+                <p className="text-gray-500 text-sm">Exploring new things</p>
               </div>
             </div>
           </div>
